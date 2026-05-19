@@ -1,17 +1,34 @@
-# E-Government Business Process Modeling
+# E-Government Process & Decision Modeling Project
 
-This project focuses on business process modeling and workflow analysis for e-government services using BPMN 2.0 and SAP Signavio.
+This project models and analyzes an e-government administrative system using BPMN and DMN in SAP Signavio.
 
-## Project Objectives
-- Analyze administrative workflows
-- Model public-sector procedures
-- Apply BPMN standards
-- Study digital governance structures
+## Overview
 
-## Tools & Frameworks
+The project combines:
+- BPMN process modeling for end-to-end workflow design
+- Subprocess modeling for detailed activity decomposition
+- DMN decision modeling for business rule definition
+
+All models were developed using SAP Signavio based on standards from the MITOS e-Government framework.
+
+## Components
+
+### 1. BPMN Main Process
+Defines the overall workflow of the e-government service.
+
+### 2. Subprocess Model
+Breaks down key activities into detailed operational steps.
+
+### 3. DMN Decision Model
+Defines decision rules and logic supporting key process steps using decision tables.
+
+## Key Concepts
+- Business Process Modeling (BPMN 2.0)
+- Decision Model and Notation (DMN)
+- Workflow Analysis
+- Digital Governance
+- Process Standardization
+
+## Tools
 - SAP Signavio
-- BPMN 2.0
 - MITOS e-Government Framework
-
-## Key Skills
-Business Process Modeling • Workflow Analysis • Digital Governance • Process Optimization
