@@ -1,4 +1,6 @@
-# E-Government Process & Decision Modeling Project
+# E-Government BPMN & DMN Modeling Project
+
+E-government BPMN process modeling with integrated DMN decision logic and subprocess decomposition using SAP Signavio.
 
 This project models and analyzes an e-government administrative system using BPMN and DMN in SAP Signavio.
 
@@ -9,7 +11,7 @@ The project combines:
 - Subprocess modeling for detailed activity decomposition
 - DMN decision modeling for business rule definition
 
-All models were developed using SAP Signavio based on standards from the MITOS e-Government framework.
+All models were developed using SAP Signavio, based on standards and process structures from the MITOS e-Government framework.
 
 ## Components
 
